@@ -1,0 +1,155 @@
+{
+  "_readme": "Nutrition data per 100 g, raw/uncooked. To change data: edit this file, increase 'version' by 1, then rebuild the app. The app re-seeds SQLite automatically when 'version' changes. Never put estimated values here: use data_status 'pending' with an empty 'nutrients' object until a value is verified.",
+  "version": 2,
+  "basis": "per 100 g, raw/uncooked",
+  "nutrient_definitions": [
+    { "key": "energy", "label": "Energy", "unit": "kcal" },
+    { "key": "protein", "label": "Protein", "unit": "g" },
+    { "key": "fat", "label": "Total fat", "unit": "g" },
+    { "key": "carbohydrate", "label": "Carbohydrate", "unit": "g" },
+    { "key": "dietary_fiber", "label": "Dietary fiber", "unit": "g" },
+    { "key": "calcium", "label": "Calcium", "unit": "mg" },
+    { "key": "phosphorus", "label": "Phosphorus", "unit": "mg" },
+    { "key": "iron", "label": "Iron", "unit": "mg" },
+    { "key": "potassium", "label": "Potassium", "unit": "mg" },
+    { "key": "sodium", "label": "Sodium", "unit": "mg" },
+    { "key": "zinc", "label": "Zinc", "unit": "mg" },
+    { "key": "thiamin", "label": "Thiamin (B1)", "unit": "mg" },
+    { "key": "riboflavin", "label": "Riboflavin (B2)", "unit": "mg" },
+    { "key": "niacin", "label": "Niacin (B3)", "unit": "mg" }
+  ],
+  "profiles": [
+    {
+      "id": "FNRI_A019",
+      "food_name": "Rice, well-milled (bigas, maputi)",
+      "source": "DOST-FNRI Philippine Food Composition Table (PhilFCT), food ID A019",
+      "data_status": "verified",
+      "note": null,
+      "nutrients": {
+        "energy": 356,
+        "protein": 7.4,
+        "fat": 0.5,
+        "carbohydrate": 80.4,
+        "dietary_fiber": 1.3,
+        "calcium": 27,
+        "phosphorus": 155,
+        "iron": 1.0,
+        "sodium": 1,
+        "thiamin": 0.10,
+        "riboflavin": 0.05,
+        "niacin": 2.8
+      }
+    },
+    {
+      "id": "FNRI_A014",
+      "food_name": "Rice, undermilled / red (pinawa/red)",
+      "source": "DOST-FNRI Philippine Food Composition Table (PhilFCT), food ID A014",
+      "data_status": "verified",
+      "note": null,
+      "nutrients": {
+        "energy": 363,
+        "protein": 8.1,
+        "fat": 2.8,
+        "carbohydrate": 76.3,
+        "dietary_fiber": 3.0,
+        "calcium": 6,
+        "phosphorus": 252,
+        "iron": 1.8,
+        "potassium": 231,
+        "sodium": 9,
+        "zinc": 2.0,
+        "thiamin": 0.04,
+        "niacin": 0.7
+      }
+    },
+    {
+      "id": "FNRI_A012",
+      "food_name": "Rice, milled, glutinous (malagkit)",
+      "source": "DOST-FNRI Philippine Food Composition Table (PhilFCT), food ID A012",
+      "data_status": "verified",
+      "note": null,
+      "nutrients": {
+        "energy": 355,
+        "protein": 6.9,
+        "fat": 0.8,
+        "carbohydrate": 80.1,
+        "dietary_fiber": 2.8,
+        "calcium": 26,
+        "phosphorus": 95,
+        "iron": 1.1,
+        "sodium": 4,
+        "thiamin": 0.14,
+        "riboflavin": 0.03,
+        "niacin": 2.0
+      }
+    },
+    {
+      "id": "FNRI_A021",
+      "food_name": "Rice, black, unpolished (bigas, itim)",
+      "source": "DOST-FNRI PhilFCT / PhilRice pigmented rice reference",
+      "data_status": "verified",
+      "note": "Rich in natural anthocyanin flavonoids and antioxidants.",
+      "nutrients": {
+        "energy": 358,
+        "protein": 8.5,
+        "fat": 3.1,
+        "carbohydrate": 74.0,
+        "dietary_fiber": 3.5,
+        "calcium": 12,
+        "phosphorus": 240,
+        "iron": 2.2,
+        "potassium": 260,
+        "sodium": 5,
+        "zinc": 2.1,
+        "thiamin": 0.16,
+        "niacin": 1.9
+      }
+    },
+    {
+      "id": "FNRI_B004",
+      "food_name": "Corn grits, white (mais, giniling, maputi)",
+      "source": "DOST-FNRI Philippine Food Composition Table (PhilFCT), food ID B004",
+      "data_status": "verified",
+      "note": "Traditional Visayas/Mindanao rice staple alternative.",
+      "nutrients": {
+        "energy": 361,
+        "protein": 8.8,
+        "fat": 1.2,
+        "carbohydrate": 78.8,
+        "dietary_fiber": 2.3,
+        "calcium": 7,
+        "phosphorus": 140,
+        "iron": 1.1,
+        "potassium": 190,
+        "sodium": 3,
+        "zinc": 1.4,
+        "thiamin": 0.15,
+        "riboflavin": 0.06,
+        "niacin": 1.4
+      }
+    },
+    {
+      "id": "FNRI_B006",
+      "food_name": "Corn grits, yellow (mais, giniling, dilaw)",
+      "source": "DOST-FNRI Philippine Food Composition Table (PhilFCT), food ID B006",
+      "data_status": "verified",
+      "note": "Natural source of beta-carotene and provitamin A.",
+      "nutrients": {
+        "energy": 360,
+        "protein": 8.7,
+        "fat": 1.5,
+        "carbohydrate": 78.0,
+        "dietary_fiber": 2.5,
+        "calcium": 8,
+        "phosphorus": 145,
+        "iron": 1.3,
+        "potassium": 210,
+        "sodium": 4,
+        "zinc": 1.5,
+        "thiamin": 0.18,
+        "riboflavin": 0.07,
+        "niacin": 1.6
+      }
+    }
+  ]
+}

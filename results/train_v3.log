@@ -1,0 +1,140 @@
+1. Loading frames...
+   Bea Red          -> train 380 | val 100
+   Black rice       -> train 380 | val 100
+   Japonica         -> train 380 | val 100
+   Pure pilit       -> train 380 | val 100
+   Red rice         -> train 380 | val 100
+   Rice corn white  -> train 380 | val 100
+   Tapol pilit      -> train 380 | val 100
+   Yellow corn      -> train 380 | val 100
+   Bea Red          -> augmented 300
+   Black rice       -> augmented 300
+   Japonica         -> augmented 300
+   Pure pilit       -> augmented 300
+   Red rice         -> augmented 300
+   Rice corn white  -> augmented 300
+   Tapol pilit      -> augmented 300
+   Yellow corn      -> augmented 300
+
+2. Stage 1 - training the head...
+D:\dev\ml-venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/5
+95/95 - 60s - 626ms/step - accuracy: 0.7553 - loss: 1.0711 - val_accuracy: 0.9846 - val_loss: 0.6322
+Epoch 2/5
+95/95 - 44s - 458ms/step - accuracy: 0.9079 - loss: 0.7548 - val_accuracy: 0.9896 - val_loss: 0.5805
+Epoch 3/5
+95/95 - 44s - 468ms/step - accuracy: 0.9296 - loss: 0.7118 - val_accuracy: 0.9846 - val_loss: 0.5881
+Epoch 4/5
+95/95 - 45s - 470ms/step - accuracy: 0.9431 - loss: 0.6848 - val_accuracy: 0.9917 - val_loss: 0.5745
+Epoch 5/5
+95/95 - 47s - 494ms/step - accuracy: 0.9484 - loss: 0.6733 - val_accuracy: 0.9937 - val_loss: 0.5729
+
+3. Stage 2 - fine-tuning the top of MobileNetV2...
+Epoch 1/12
+
+Epoch 1: val_loss improved from None to 0.56731, saving model to d:\Rice Grain App\best_rice_model.keras
+
+Epoch 1: finished saving model to d:\Rice Grain App\best_rice_model.keras
+95/95 - 75s - 789ms/step - accuracy: 0.9099 - loss: 0.7563 - val_accuracy: 0.9996 - val_loss: 0.5673 - learning_rate: 1.0000e-04
+Epoch 2/12
+
+Epoch 2: val_loss did not improve from 0.56731
+95/95 - 60s - 628ms/step - accuracy: 0.9609 - loss: 0.6392 - val_accuracy: 0.9787 - val_loss: 0.5762 - learning_rate: 1.0000e-04
+Epoch 3/12
+
+Epoch 3: val_loss improved from 0.56731 to 0.55396, saving model to d:\Rice Grain App\best_rice_model.keras
+
+Epoch 3: finished saving model to d:\Rice Grain App\best_rice_model.keras
+95/95 - 62s - 656ms/step - accuracy: 0.9730 - loss: 0.6100 - val_accuracy: 0.9796 - val_loss: 0.5540 - learning_rate: 1.0000e-04
+Epoch 4/12
+
+Epoch 4: val_loss improved from 0.55396 to 0.51805, saving model to d:\Rice Grain App\best_rice_model.keras
+
+Epoch 4: finished saving model to d:\Rice Grain App\best_rice_model.keras
+95/95 - 59s - 619ms/step - accuracy: 0.9664 - loss: 0.6124 - val_accuracy: 0.9996 - val_loss: 0.5181 - learning_rate: 1.0000e-04
+Epoch 5/12
+
+Epoch 5: val_loss improved from 0.51805 to 0.51114, saving model to d:\Rice Grain App\best_rice_model.keras
+
+Epoch 5: finished saving model to d:\Rice Grain App\best_rice_model.keras
+95/95 - 61s - 644ms/step - accuracy: 0.9655 - loss: 0.6129 - val_accuracy: 0.9925 - val_loss: 0.5111 - learning_rate: 1.0000e-04
+Epoch 6/12
+
+Epoch 6: val_loss improved from 0.51114 to 0.49605, saving model to d:\Rice Grain App\best_rice_model.keras
+
+Epoch 6: finished saving model to d:\Rice Grain App\best_rice_model.keras
+95/95 - 58s - 608ms/step - accuracy: 0.9865 - loss: 0.5686 - val_accuracy: 0.9996 - val_loss: 0.4961 - learning_rate: 1.0000e-04
+Epoch 7/12
+
+Epoch 7: val_loss did not improve from 0.49605
+95/95 - 59s - 620ms/step - accuracy: 0.9826 - loss: 0.5687 - val_accuracy: 0.9904 - val_loss: 0.5255 - learning_rate: 1.0000e-04
+Epoch 8/12
+
+Epoch 8: ReduceLROnPlateau reducing learning rate to 4.999999873689376e-05.
+
+Epoch 8: val_loss did not improve from 0.49605
+95/95 - 58s - 614ms/step - accuracy: 0.9750 - loss: 0.5826 - val_accuracy: 1.0000 - val_loss: 0.4968 - learning_rate: 1.0000e-04
+Epoch 9/12
+
+Epoch 9: val_loss improved from 0.49605 to 0.48738, saving model to d:\Rice Grain App\best_rice_model.keras
+
+Epoch 9: finished saving model to d:\Rice Grain App\best_rice_model.keras
+95/95 - 60s - 630ms/step - accuracy: 0.9905 - loss: 0.5453 - val_accuracy: 1.0000 - val_loss: 0.4874 - learning_rate: 5.0000e-05
+Epoch 10/12
+
+Epoch 10: val_loss did not improve from 0.48738
+95/95 - 56s - 590ms/step - accuracy: 0.9895 - loss: 0.5383 - val_accuracy: 0.9983 - val_loss: 0.4877 - learning_rate: 5.0000e-05
+Epoch 11/12
+
+Epoch 11: ReduceLROnPlateau reducing learning rate to 2.499999936844688e-05.
+
+Epoch 11: val_loss did not improve from 0.48738
+95/95 - 56s - 594ms/step - accuracy: 0.9865 - loss: 0.5440 - val_accuracy: 0.9983 - val_loss: 0.5000 - learning_rate: 5.0000e-05
+Epoch 12/12
+
+Epoch 12: val_loss improved from 0.48738 to 0.48644, saving model to d:\Rice Grain App\best_rice_model.keras
+
+Epoch 12: finished saving model to d:\Rice Grain App\best_rice_model.keras
+95/95 - 57s - 599ms/step - accuracy: 0.9914 - loss: 0.5292 - val_accuracy: 1.0000 - val_loss: 0.4864 - learning_rate: 2.5000e-05
+
+4. Exporting TFLite...
+Saved artifact at 'C:\Users\FAJARD~1\AppData\Local\Temp\tmpngzyhz85'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(1, 224, 224, 3), dtype=tf.float32, name='keras_tensor_491')
+Output Type:
+  TensorSpec(shape=(1, 8), dtype=tf.float32, name=None)
+Captures:
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796047393.289968    6268 tf_tfl_flatbuffer_helpers.cc:365] Ignored output_format.
+W0000 00:00:1796047393.291656    6268 tf_tfl_flatbuffer_helpers.cc:368] Ignored drop_control_dependency.
+I0000 00:00:1796047393.593828    6268 mlir_graph_optimization_pass.cc:401] MLIR V1 optimization pass is not enabled
+   saved d:\Rice Grain App\assets\models\rice_model.tflite (9305 KB)
+D:\dev\ml-venv\Lib\site-packages\tensorflow\lite\python\interpreter.py:451: UserWarning:     Warning: Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+
+=== HOLD-OUT ACCURACY (app's 3-scale pipeline, TFLite) ===
+   normal     : 100.0%  (800/800)
+   dim        : 100.0%  (800/800)
+   bright     : 100.0%  (800/800)
+   blurry     : 100.0%  (800/800)
+   warm_light : 100.0%  (800/800)
+   'normal' photos below the app's 0.60 confidence threshold: 0/800
+
+Per-variety (normal):
+   Bea Red         : 100.0%  
+   Black rice      : 100.0%  
+   Japonica        : 100.0%  
+   Pure pilit      : 100.0%  
+   Red rice        : 100.0%  
+   Rice corn white : 100.0%  
+   Tapol pilit     : 100.0%  
+   Yellow corn     : 100.0%  
+
+Total time: 1536s
+V3 EXIT 0

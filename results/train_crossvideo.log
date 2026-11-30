@@ -1,0 +1,108 @@
+1. Loading frames...
+   Bea Red          -> train 250 | val 250
+   Black rice       -> train 250 | val 250
+   Japonica         -> train 250 | val 250
+   Pure pilit       -> train 250 | val 250
+   Red rice         -> train 250 | val 250
+   Rice corn white  -> train 250 | val 250
+   Tapol pilit      -> train 250 | val 250
+   Yellow corn      -> train 250 | val 250
+
+2. Stage 1 - training the head...
+D:\dev\ml-venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/5
+63/63 - 79s - 1s/step - accuracy: 0.8585 - loss: 0.8808 - val_accuracy: 0.3955 - val_loss: 2.5042
+Epoch 2/5
+63/63 - 61s - 967ms/step - accuracy: 0.9780 - loss: 0.6129 - val_accuracy: 0.4023 - val_loss: 2.2350
+Epoch 3/5
+63/63 - 60s - 949ms/step - accuracy: 0.9890 - loss: 0.5813 - val_accuracy: 0.3638 - val_loss: 2.2701
+Epoch 4/5
+63/63 - 61s - 969ms/step - accuracy: 0.9900 - loss: 0.5712 - val_accuracy: 0.4278 - val_loss: 2.2071
+Epoch 5/5
+63/63 - 62s - 986ms/step - accuracy: 0.9945 - loss: 0.5615 - val_accuracy: 0.3898 - val_loss: 2.2821
+
+3. Stage 2 - fine-tuning the top of MobileNetV2...
+Epoch 1/12
+
+Epoch 1: val_loss improved from None to 3.23416, saving model to d:\Rice Grain App\best_rice_model_crossvideo_test.keras
+
+Epoch 1: finished saving model to d:\Rice Grain App\best_rice_model_crossvideo_test.keras
+63/63 - 85s - 1s/step - accuracy: 0.9605 - loss: 0.6524 - val_accuracy: 0.3515 - val_loss: 3.2342 - learning_rate: 1.0000e-04
+Epoch 2/12
+
+Epoch 2: val_loss improved from 3.23416 to 2.25300, saving model to d:\Rice Grain App\best_rice_model_crossvideo_test.keras
+
+Epoch 2: finished saving model to d:\Rice Grain App\best_rice_model_crossvideo_test.keras
+63/63 - 71s - 1s/step - accuracy: 0.9975 - loss: 0.5491 - val_accuracy: 0.3955 - val_loss: 2.2530 - learning_rate: 1.0000e-04
+Epoch 3/12
+
+Epoch 3: val_loss improved from 2.25300 to 2.10031, saving model to d:\Rice Grain App\best_rice_model_crossvideo_test.keras
+
+Epoch 3: finished saving model to d:\Rice Grain App\best_rice_model_crossvideo_test.keras
+63/63 - 68s - 1s/step - accuracy: 0.9985 - loss: 0.5357 - val_accuracy: 0.4533 - val_loss: 2.1003 - learning_rate: 1.0000e-04
+Epoch 4/12
+
+Epoch 4: val_loss did not improve from 2.10031
+63/63 - 66s - 1s/step - accuracy: 0.9990 - loss: 0.5274 - val_accuracy: 0.4557 - val_loss: 2.1384 - learning_rate: 1.0000e-04
+Epoch 5/12
+
+Epoch 5: ReduceLROnPlateau reducing learning rate to 4.999999873689376e-05.
+
+Epoch 5: val_loss did not improve from 2.10031
+63/63 - 66s - 1s/step - accuracy: 0.9980 - loss: 0.5276 - val_accuracy: 0.4405 - val_loss: 2.4153 - learning_rate: 1.0000e-04
+Epoch 6/12
+
+Epoch 6: val_loss did not improve from 2.10031
+63/63 - 66s - 1s/step - accuracy: 1.0000 - loss: 0.5186 - val_accuracy: 0.4572 - val_loss: 2.2028 - learning_rate: 5.0000e-05
+Epoch 7/12
+
+Epoch 7: ReduceLROnPlateau reducing learning rate to 2.499999936844688e-05.
+
+Epoch 7: val_loss did not improve from 2.10031
+63/63 - 68s - 1s/step - accuracy: 1.0000 - loss: 0.5117 - val_accuracy: 0.4578 - val_loss: 2.1630 - learning_rate: 5.0000e-05
+Epoch 8/12
+
+Epoch 8: val_loss did not improve from 2.10031
+63/63 - 68s - 1s/step - accuracy: 0.9995 - loss: 0.5099 - val_accuracy: 0.4582 - val_loss: 2.1798 - learning_rate: 2.5000e-05
+
+4. Exporting TFLite...
+Saved artifact at 'C:\Users\FAJARD~1\AppData\Local\Temp\tmp7jtmzn6v'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(1, 224, 224, 3), dtype=tf.float32, name='keras_tensor_491')
+Output Type:
+  TensorSpec(shape=(1, 8), dtype=tf.float32, name=None)
+Captures:
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+W0000 00:00:1796041747.082310   31288 tf_tfl_flatbuffer_helpers.cc:365] Ignored output_format.
+W0000 00:00:1796041747.083926   31288 tf_tfl_flatbuffer_helpers.cc:368] Ignored drop_control_dependency.
+I0000 00:00:1796041747.339460   31288 mlir_graph_optimization_pass.cc:401] MLIR V1 optimization pass is not enabled
+   saved d:\Rice Grain App\assets\models\rice_model_crossvideo_test.tflite (9305 KB)
+D:\dev\ml-venv\Lib\site-packages\tensorflow\lite\python\interpreter.py:451: UserWarning:     Warning: Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+
+=== HOLD-OUT ACCURACY (app's 3-scale pipeline, TFLite) ===
+   normal     :  39.3%  (786/2000)
+   dim        :  38.6%  (771/2000)
+   bright     :  37.8%  (756/2000)
+   blurry     :  37.5%  (749/2000)
+   warm_light :  42.4%  (847/2000)
+   'normal' photos below the app's 0.60 confidence threshold: 1127/2000
+
+Per-variety (normal):
+   Bea Red         : 100.0%  
+   Black rice      :   0.0%  confused with Tapol pilit=179, Bea Red=71
+   Japonica        :   0.0%  confused with Bea Red=250
+   Pure pilit      :   0.0%  confused with Bea Red=250
+   Red rice        :   0.0%  confused with Tapol pilit=235, Bea Red=15
+   Rice corn white :  14.8%  confused with Bea Red=213
+   Tapol pilit     : 100.0%  
+   Yellow corn     :  99.6%  confused with Bea Red=1
+
+Total time: 1827s
+CROSS EXIT 127

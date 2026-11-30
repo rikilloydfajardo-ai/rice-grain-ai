@@ -1,0 +1,6 @@
+tensorflow==2.18.*
+opencv-python
+pillow
+numpy
+scikit-learn
+matplotlib

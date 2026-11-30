@@ -1,0 +1,180 @@
+{
+  "_readme": "One entry per class. 'id' must match a line in assets/models/labels.txt. 'nutrition_profile_id' must match an 'id' in nutrition.json. 'category' is one of: documented, market, da_listed.",
+  "varieties": [
+    {
+      "id": "bea_red",
+      "name": "Bea Red",
+      "grain_color": "Red",
+      "color_hex": "#A44238",
+      "category": "market",
+      "evidence_note": "Monitored at Cabadbaran Public Market, local upland variety",
+      "description": "A traditional upland red rice variety commonly sold in Agusan del Norte. Known for its reddish-brown pericarp, rich nutty aroma, and high dietary fiber content.",
+      "nutrition_profile_id": "FNRI_A014",
+      "nutrition_note": "Nutritional values based on DOST-FNRI undermilled pigmented rice.",
+      "health_tags": [
+        "High Dietary Fiber",
+        "Low Glycemic Index",
+        "Antioxidant Rich",
+        "Whole Grain"
+      ],
+      "water_ratio": 1.75,
+      "cooking_time_mins": 35,
+      "cooking_tips": "Wash gently once. Soak for 20-30 minutes before cooking for softer texture. Rest 10 minutes before fluffing.",
+      "market_price_range": "₱52 – ₱60 / kg",
+      "avg_price_per_kg": 56.0
+    },
+    {
+      "id": "black_rice",
+      "name": "Black Rice",
+      "grain_color": "Black/Purple-black",
+      "color_hex": "#2A1B2D",
+      "category": "market",
+      "evidence_note": "Specialty grain sold at Cabadbaran Public Market",
+      "description": "Deep purple-black pigmented rice renowned for its high anthocyanin antioxidant content. Kept unpolished to preserve its nutrient-rich outer bran layer.",
+      "nutrition_profile_id": "FNRI_A021",
+      "nutrition_note": "Values derived from DOST-FNRI unpolished black pigmented rice.",
+      "health_tags": [
+        "Anthocyanin Powerhouse",
+        "Highest Antioxidant",
+        "Heart Healthy",
+        "Diabetic-Friendly"
+      ],
+      "water_ratio": 2.0,
+      "cooking_time_mins": 40,
+      "cooking_tips": "Rich deep anthocyanin hue. Soak in cooking water for 30 minutes to preserve antioxidants and soften bran.",
+      "market_price_range": "₱75 – ₱95 / kg",
+      "avg_price_per_kg": 85.0
+    },
+    {
+      "id": "japonica",
+      "name": "Japonica Rice",
+      "grain_color": "Translucent White",
+      "color_hex": "#F4EFE1",
+      "category": "documented",
+      "evidence_note": "Documented specialty variety / market monitored",
+      "description": "Short-to-medium grain rice with translucent, rounded kernels. When cooked, it has a moist, tender, and slightly clingy texture favored for premium table rice.",
+      "nutrition_profile_id": "FNRI_A019",
+      "nutrition_note": "Values for well-milled table rice (DOST-FNRI PhilFCT).",
+      "health_tags": [
+        "Tender & Clingy",
+        "Premium Table Rice",
+        "Quick Digesting"
+      ],
+      "water_ratio": 1.2,
+      "cooking_time_mins": 20,
+      "cooking_tips": "Rinse until water runs clear. Cook with 1:1.2 water ratio. Let steam for 10 minutes after heat is turned off.",
+      "market_price_range": "₱60 – ₱75 / kg",
+      "avg_price_per_kg": 68.0
+    },
+    {
+      "id": "pure_pilit",
+      "name": "Pure Pilit (White Glutinous)",
+      "grain_color": "Opaque Chalky White",
+      "color_hex": "#FAF7EC",
+      "category": "market",
+      "evidence_note": "Staple glutinous rice sold at Cabadbaran Public Market",
+      "description": "Traditional white glutinous (malagkit) rice with solid, chalky-white grains. Very low in amylose and high in amylopectin, producing maximum stickiness for kakanin.",
+      "nutrition_profile_id": "FNRI_A012",
+      "nutrition_note": "Official DOST-FNRI values for milled glutinous rice (malagkit).",
+      "health_tags": [
+        "Kakanin Quality",
+        "High Amylopectin",
+        "Maximum Stickiness",
+        "Energy Dense"
+      ],
+      "water_ratio": 0.75,
+      "cooking_time_mins": 25,
+      "cooking_tips": "Best for biko, puto maya, and suman. Soak for 1-2 hours before steaming for even stickiness without turning mushy.",
+      "market_price_range": "₱65 – ₱80 / kg",
+      "avg_price_per_kg": 72.0
+    },
+    {
+      "id": "red_rice",
+      "name": "Red Rice",
+      "grain_color": "Red",
+      "color_hex": "#9C4A3A",
+      "category": "market",
+      "evidence_note": "Sold and monitored at Cabadbaran Public Market",
+      "description": "Undermilled whole grain rice with a natural red bran coat. Retains essential germ nutrients, minerals (iron, zinc), and dietary fiber.",
+      "nutrition_profile_id": "FNRI_A014",
+      "nutrition_note": "Official DOST-FNRI values for undermilled rice (pinawa/red).",
+      "health_tags": [
+        "Undermilled Bran",
+        "Iron & Zinc Rich",
+        "Fiber Boost",
+        "Weight Management"
+      ],
+      "water_ratio": 1.75,
+      "cooking_time_mins": 35,
+      "cooking_tips": "Retains the reddish bran layer. Simmer slowly on low heat. Mix 50:50 with white rice if transitioning.",
+      "market_price_range": "₱50 – ₱58 / kg",
+      "avg_price_per_kg": 54.0
+    },
+    {
+      "id": "rice_corn_white",
+      "name": "Rice Corn White (Bugas Mais)",
+      "grain_color": "White/Cream",
+      "color_hex": "#EFE8D0",
+      "category": "market",
+      "evidence_note": "Traditional Visayas/Mindanao staple at Cabadbaran Public Market",
+      "description": "De-hulled, milled white corn grits (bugas mais puti). A major traditional dietary staple in Northern Mindanao, often eaten as a low-glycemic, fiber-rich rice substitute.",
+      "nutrition_profile_id": "FNRI_B004",
+      "nutrition_note": "Official DOST-FNRI values for white corn grits (mais, giniling, maputi).",
+      "health_tags": [
+        "0% Gluten",
+        "Low Glycemic Index",
+        "Satiety Booster",
+        "Diabetic Alternative"
+      ],
+      "water_ratio": 2.0,
+      "cooking_time_mins": 30,
+      "cooking_tips": "Traditional Visayas/Mindanao staple. Bring water to a rapid boil, add grits, lower heat, and stir constantly for first 5 mins.",
+      "market_price_range": "₱42 – ₱48 / kg",
+      "avg_price_per_kg": 45.0
+    },
+    {
+      "id": "tapol_pilit",
+      "name": "Tapol Pilit (Purple Glutinous)",
+      "grain_color": "Purple/Violet-black",
+      "color_hex": "#4A2E4B",
+      "category": "market",
+      "evidence_note": "Local specialty glutinous rice at Cabadbaran Public Market",
+      "description": "Traditional purple pigmented glutinous rice (pilit tapol). Valued across the Caraga region for its fragrant natural purple dye and stickiness in making puto maya and bibingka.",
+      "nutrition_profile_id": "FNRI_A012",
+      "nutrition_note": "Values based on DOST-FNRI glutinous rice reference data.",
+      "health_tags": [
+        "Natural Pigment",
+        "Flavonoid Antioxidants",
+        "Specialty Kakanin",
+        "Aromatic"
+      ],
+      "water_ratio": 1.0,
+      "cooking_time_mins": 30,
+      "cooking_tips": "Famous for authentic purple puto maya and champorado. Often blended with white pilit (30:70 ratio) for optimal texture and color.",
+      "market_price_range": "₱80 – ₱100 / kg",
+      "avg_price_per_kg": 90.0
+    },
+    {
+      "id": "yellow_corn",
+      "name": "Yellow Corn (Bugas Mais Dalag)",
+      "grain_color": "Golden Yellow",
+      "color_hex": "#E8A735",
+      "category": "market",
+      "evidence_note": "Traditional staple grain at Cabadbaran Public Market",
+      "description": "Milled yellow corn grits (bugas mais dilaw). Highly nutritious grain rich in natural carotenoids (vitamin A precursor), protein, and dietary fiber.",
+      "nutrition_profile_id": "FNRI_B006",
+      "nutrition_note": "Official DOST-FNRI values for yellow corn grits (mais, giniling, dilaw).",
+      "health_tags": [
+        "Beta-Carotene (Vit A)",
+        "High Fiber & Protein",
+        "Heart Friendly",
+        "Low GI Staple"
+      ],
+      "water_ratio": 2.0,
+      "cooking_time_mins": 30,
+      "cooking_tips": "Rich golden grits packed with lutein & zeaxanthin. Excellent combined with white rice (70:30) or cooked standalone as staple.",
+      "market_price_range": "₱44 – ₱50 / kg",
+      "avg_price_per_kg": 46.0
+    }
+  ]
+}

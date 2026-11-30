@@ -1,0 +1,50 @@
+name: rice_grain_app
+description: "AI-Based Rice Grain Variety Classification and Nutritional Information System"
+publish_to: 'none' # private app, not published to pub.dev
+
+# versionName+versionCode on Android.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Camera and images
+  camera: ^0.12.1              # live preview + capture
+  image_picker: ^1.2.4         # choose a photo from the gallery
+  image_cropper: ^13.0.0       # crop screen (uCrop)
+  image: ^4.12.0               # decode / resize / read pixels in pure Dart
+
+  # On-device AI
+  tflite_flutter: ^0.12.1      # TensorFlow Lite interpreter
+
+  # Local storage (offline)
+  sqflite: ^2.4.4+1            # SQLite database
+  path_provider: ^2.1.6        # app documents directory
+  path: ^1.9.1                 # safe file-path joining
+
+  # App plumbing
+  provider: ^6.1.5+1           # state management
+  permission_handler: ^13.0.2  # camera permission
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Listing a folder bundles every file directly inside it.
+  assets:
+    # labels.txt now; drop rice_model.tflite in here when the model is trained.
+    - assets/models/
+    # varieties.json and nutrition.json
+    - assets/data/
+    # App logo and graphical assets
+    - assets/images/

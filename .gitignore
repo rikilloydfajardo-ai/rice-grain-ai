@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+training/*.keras
+training/*.log
+
+# Release artifacts go to GitHub Releases
+*.apk
+*.aab
+
+# Local / secrets
+.env
+local.properties
+key.properties
+*.jks
+*.keystore
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/

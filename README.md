@@ -62,7 +62,7 @@ flutter test
 cd training
 python -m venv .venv && .venv\Scripts\activate        # Windows
 pip install -r requirements.txt
-set RICE_DATASET_DIR=D:\Rice Grain Varieties          # see dataset/README.md
+set RICE_DATASET_DIR=D:\Rice Grain Varieties          # download: see dataset/README.md
 python augment_new_photos.py                          # optional, if photos_* folders exist
 python train_rice_model.py                            # writes app/assets/models/rice_model.tflite
 python train_rice_model.py --cross-video              # generalisation test (separate model file)
@@ -84,6 +84,8 @@ Training takes about 25 minutes on a laptop CPU (Intel i5-12450H).
 - An AI coding assistant (Claude) was used for code review, model debugging, evaluation scripts and slide drafting.
 
 ## Team
-- [Member 1]
-- [Member 2]
-- [Member 3]
+- Riki Lloyd T. Fajardo — rikilloyd.fajardo@csucc.edu.ph
+- Bernadine Cabilogan
+- Johnny Guzon
+
+CLCZ4 · CSC 120 – Intelligent Systems · 1st Semester, A.Y. 2026–2027

@@ -2,7 +2,7 @@
 
 The full dataset (≈ 740 MB) is not stored in Git.
 
-**Download:** [add Google Drive / OneDrive link here]
+**Download:** [Rice Grain Varieties dataset (Google Drive)](https://drive.google.com/file/d/1qThrirX8tdbPOTuPfRv96SFzEEL8aaal/view?usp=sharing)
 
 ## Contents
 
